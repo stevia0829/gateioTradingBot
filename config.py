@@ -1,6 +1,11 @@
+import os
+from dotenv import load_dotenv
+
+load_dotenv()
+
 # Gate.io API配置
-API_KEY = "caaef1e8585fc609814e7fb39c3efd09"  # 从Gate.io获取
-API_SECRET = "7159ab4e83ac8423f0e8aa9117fb1245cf906d758a5c25b235e820b4d76c018b"  # 从Gate.io获取
+API_KEY = os.getenv("API_KEY")
+API_SECRET = os.getenv("API_SECRET")
 
 # 交易参数配置
 SYMBOL = "ETH_USDT"  # 交易对
